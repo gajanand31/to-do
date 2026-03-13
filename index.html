@@ -12,27 +12,23 @@
     header h1 { font-size: 1.8rem; font-weight: 700; color: #4f46e5; }
     .date-badge { background: #e0e7ff; color: #4f46e5; padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; }
 
-    /* Stats */
     .stats { max-width: 900px; margin: 0 auto 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
     .stat-card { background: #fff; border-radius: 12px; padding: 12px 16px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
     .stat-card .num { font-size: 1.5rem; font-weight: 800; }
     .stat-card .lbl { font-size: 0.7rem; color: #94a3b8; margin-top: 2px; text-transform: uppercase; letter-spacing: .05em; }
     .stat-total .num { color: #4f46e5; } .stat-done .num { color: #10b981; } .stat-high .num { color: #ef4444; } .stat-today .num { color: #f59e0b; }
 
-    /* Progress */
     .progress-section { max-width: 900px; margin: 0 auto 20px; background: #fff; border-radius: 14px; padding: 14px 20px; box-shadow: 0 2px 8px rgba(79,70,229,.08); display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
     .progress-label { font-size: 0.82rem; color: #64748b; white-space: nowrap; }
     .progress-bar-wrap { flex: 1; min-width: 100px; background: #e2e8f0; border-radius: 99px; height: 9px; overflow: hidden; }
     .progress-bar-fill { height: 100%; background: linear-gradient(90deg,#4f46e5,#7c3aed); border-radius: 99px; transition: width .4s; width: 0%; }
     .progress-count { font-size: 0.82rem; font-weight: 700; color: #4f46e5; white-space: nowrap; }
 
-    /* Tabs */
     .tabs { max-width: 900px; margin: 0 auto 16px; display: flex; gap: 8px; flex-wrap: wrap; }
     .tab-btn { padding: 7px 16px; border-radius: 20px; border: 2px solid transparent; background: #fff; cursor: pointer; font-size: 0.82rem; font-weight: 600; color: #64748b; transition: all .2s; }
     .tab-btn:hover { background: #e0e7ff; color: #4f46e5; }
     .tab-btn.active { background: #4f46e5; color: #fff; border-color: #4f46e5; }
 
-    /* Add form */
     .add-form { max-width: 900px; margin: 0 auto 20px; background: #fff; border-radius: 16px; padding: 18px 20px; box-shadow: 0 2px 10px rgba(79,70,229,.1); }
     .add-form-title { font-size: 0.75rem; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 12px; }
     .form-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
@@ -45,7 +41,6 @@
     .add-btn:hover { background: #4338ca; }
     .form-divider { width: 100%; border: none; border-top: 1.5px dashed #e2e8f0; margin: 10px 0; }
 
-    /* Filter bar */
     .filter-bar { max-width: 900px; margin: 0 auto 16px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
     .search-wrap { position: relative; flex: 1; min-width: 160px; }
     .search-wrap input { width: 100%; padding: 8px 12px 8px 34px; border: 1.5px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; background: #fff; outline: none; }
@@ -57,18 +52,16 @@
     .gray-btn { background: #f1f5f9; color: #64748b; }
     .gray-btn:hover { background: #e2e8f0; }
 
-    /* Main container */
     .main-container { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
 
-    /* Category section */
-    .cat-header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; cursor: pointer; user-select: none; }
+    .cat-header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; cursor: pointer; user-select: none; background: #fff; border-radius: 10px; padding: 8px 12px; box-shadow: 0 1px 4px rgba(0,0,0,.06); transition: background .15s; }
+    .cat-header:hover { background: #f0f4ff; }
     .cat-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
     .cat-name { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #64748b; }
     .cat-count { background: #f1f5f9; color: #64748b; border-radius: 99px; padding: 1px 8px; font-size: 0.7rem; font-weight: 600; }
-    .cat-toggle { margin-left: auto; color: #cbd5e1; font-size: 0.7rem; transition: transform .2s; }
+    .cat-toggle { margin-left: auto; color: #4f46e5; font-size: 0.75rem; font-weight: 700; background: #e0e7ff; border-radius: 99px; padding: 2px 8px; transition: transform .25s; display: inline-block; }
     .cat-toggle.collapsed { transform: rotate(-90deg); }
 
-    /* Project card */
     .project-card { background: #fff; border-radius: 14px; box-shadow: 0 1px 6px rgba(0,0,0,.07); border-left: 4px solid transparent; overflow: hidden; animation: fadeIn .2s ease; }
     @keyframes fadeIn { from { opacity:0; transform:translateY(-4px); } to { opacity:1; transform:translateY(0); } }
     .project-card.priority-high { border-left-color: #ef4444; }
@@ -76,7 +69,6 @@
     .project-card.priority-low { border-left-color: #10b981; }
     .project-card.all-done { opacity: .6; }
 
-    /* Project header row */
     .project-header { padding: 13px 16px; display: flex; align-items: flex-start; gap: 10px; }
     .proj-check { width: 20px; height: 20px; border: 2px solid #cbd5e1; border-radius: 6px; flex-shrink: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all .2s; margin-top: 2px; }
     .proj-check.checked { background: #4f46e5; border-color: #4f46e5; }
@@ -92,13 +84,10 @@
     .act-edit { background:#f1f5f9; color:#64748b; } .act-edit:hover { background:#e0e7ff; color:#4f46e5; }
     .act-del { background:#f1f5f9; color:#64748b; } .act-del:hover { background:#fee2e2; color:#ef4444; }
 
-    /* Task progress mini */
     .task-progress-mini { font-size: 0.68rem; background: #e0e7ff; color: #4f46e5; padding: 1px 7px; border-radius: 99px; font-weight: 700; }
 
-    /* Tasks panel */
     .tasks-panel { border-top: 1px solid #f1f5f9; background: #fafbff; }
 
-    /* Task item */
     .task-item { display: flex; align-items: flex-start; gap: 10px; padding: 9px 16px 9px 46px; border-bottom: 1px solid #f1f5f9; }
     .task-item:last-of-type { border-bottom: none; }
     .task-check { width: 16px; height: 16px; border: 2px solid #cbd5e1; border-radius: 4px; flex-shrink: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all .2s; margin-top: 2px; }
@@ -113,8 +102,8 @@
     .task-due-badge.future  { background: #f1f5f9; color: #64748b; }
     .task-del-btn { width: 22px; height: 22px; border: none; background: none; cursor: pointer; color: #cbd5e1; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; border-radius: 4px; transition: all .2s; flex-shrink: 0; margin-top: 1px; }
     .task-del-btn:hover { background: #fee2e2; color: #ef4444; }
+    .task-done-row { background: #f8fafc; opacity: 0.7; border-left: 3px solid #e2e8f0; }
 
-    /* Add task inline row */
     .add-task-row { display: flex; gap: 6px; padding: 10px 16px 10px 46px; align-items: center; background: #fafbff; }
     .add-task-input { flex: 1; padding: 6px 10px; border: 1.5px solid #e2e8f0; border-radius: 7px; font-size: 0.85rem; outline: none; background: #fff; }
     .add-task-input:focus { border-color: #4f46e5; }
@@ -123,7 +112,6 @@
     .add-task-btn { padding: 6px 12px; background: #4f46e5; color: #fff; border: none; border-radius: 7px; font-size: 0.8rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
     .add-task-btn:hover { background: #4338ca; }
 
-    /* Modal */
     .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 100; align-items: center; justify-content: center; }
     .modal-overlay.show { display: flex; }
     .modal { background: #fff; border-radius: 16px; padding: 24px; width: 100%; max-width: 420px; margin: 16px; box-shadow: 0 20px 40px rgba(0,0,0,.15); }
@@ -136,7 +124,6 @@
     .modal-save { padding: 8px 16px; background: #4f46e5; color: #fff; border: none; border-radius: 8px; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
     .modal-save:hover { background: #4338ca; }
 
-    /* Toast */
     .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px); background: #1e1e2e; color: #fff; padding: 10px 20px; border-radius: 99px; font-size: 0.85rem; font-weight: 600; z-index: 200; transition: transform .3s ease; pointer-events: none; }
     .toast.show { transform: translateX(-50%) translateY(0); }
 
@@ -179,7 +166,6 @@
   <button class="tab-btn" data-tab="done">Done</button>
 </div>
 
-<!-- Add Form -->
 <div class="add-form">
   <div class="add-form-title">➕ Add Task</div>
   <div class="form-row">
@@ -222,7 +208,6 @@
   </div>
 </div>
 
-<!-- Filter bar -->
 <div class="filter-bar">
   <div class="search-wrap">
     <span class="search-icon">🔍</span>
@@ -249,7 +234,6 @@
 
 <div class="main-container" id="mainContainer"></div>
 
-<!-- Edit Project Modal -->
 <div class="modal-overlay" id="editModal">
   <div class="modal">
     <h2>✏️ Edit Project</h2>
@@ -300,44 +284,43 @@
   const today = new Date().toISOString().split('T')[0];
 
   const DEFAULTS = [
-    { id:'p1', name:'Q1 Review',        category:'Work',     priority:'high',   done:false, createdAt:1,  tasks:[
-        { id:'t1', title:'Review project report',    due:today, done:false },
-        { id:'t2', title:'Prepare meeting agenda',   due:'',    done:false },
+    { id:'p1', name:'Q1 Review', category:'Work', priority:'high', done:false, createdAt:1, tasks:[
+        { id:'t1', title:'Review project report', due:today, done:false },
+        { id:'t2', title:'Prepare meeting agenda', due:'', done:false },
     ]},
-    { id:'p2', name:'Client Work',      category:'Work',     priority:'medium', done:false, createdAt:2,  tasks:[
-        { id:'t3', title:'Reply to client emails',   due:today, done:false },
+    { id:'p2', name:'Client Work', category:'Work', priority:'medium', done:false, createdAt:2, tasks:[
+        { id:'t3', title:'Reply to client emails', due:today, done:false },
     ]},
-    { id:'p3', name:'Fitness',          category:'Health',   priority:'medium', done:false, createdAt:3,  tasks:[
-        { id:'t4', title:'Morning workout — 30 min', due:today, done:true  },
-        { id:'t5', title:'Meal prep for the week',   due:'',    done:false },
+    { id:'p3', name:'Fitness', category:'Health', priority:'medium', done:false, createdAt:3, tasks:[
+        { id:'t4', title:'Morning workout — 30 min', due:today, done:true },
+        { id:'t5', title:'Meal prep for the week', due:'', done:false },
     ]},
-    { id:'p4', name:'Health',           category:'Health',   priority:'low',    done:false, createdAt:4,  tasks:[
-        { id:'t6', title:'Schedule dentist appt',    due:'',    done:false },
+    { id:'p4', name:'Health', category:'Health', priority:'low', done:false, createdAt:4, tasks:[
+        { id:'t6', title:'Schedule dentist appt', due:'', done:false },
     ]},
-    { id:'p5', name:'Budget 2026',      category:'Finance',  priority:'high',   done:false, createdAt:5,  tasks:[
-        { id:'t7', title:'Pay electricity bill',     due:today, done:false },
-        { id:'t8', title:'Review monthly budget',    due:'',    done:false },
+    { id:'p5', name:'Budget 2026', category:'Finance', priority:'high', done:false, createdAt:5, tasks:[
+        { id:'t7', title:'Pay electricity bill', due:today, done:false },
+        { id:'t8', title:'Review monthly budget', due:'', done:false },
     ]},
-    { id:'p6', name:'Python',           category:'Learning', priority:'medium', done:false, createdAt:6,  tasks:[
-        { id:'t9', title:'Complete Python module',   due:'',    done:false },
+    { id:'p6', name:'Python', category:'Learning', priority:'medium', done:false, createdAt:6, tasks:[
+        { id:'t9', title:'Complete Python module', due:'', done:false },
     ]},
-    { id:'p7', name:'Reading',          category:'Learning', priority:'low',    done:false, createdAt:7,  tasks:[
-        { id:'ta', title:'Finish Atomic Habits',     due:'',    done:false },
+    { id:'p7', name:'Reading', category:'Learning', priority:'low', done:false, createdAt:7, tasks:[
+        { id:'ta', title:'Finish Atomic Habits', due:'', done:false },
     ]},
-    { id:'p8', name:'Errands',          category:'Shopping', priority:'medium', done:false, createdAt:8,  tasks:[
-        { id:'tb', title:'Buy groceries',            due:today, done:false },
+    { id:'p8', name:'Errands', category:'Shopping', priority:'medium', done:false, createdAt:8, tasks:[
+        { id:'tb', title:'Buy groceries', due:today, done:false },
     ]},
-    { id:'p9', name:'Family',           category:'Personal', priority:'medium', done:false, createdAt:9,  tasks:[
-        { id:'tc', title:'Call mom & dad',           due:today, done:false },
+    { id:'p9', name:'Family', category:'Personal', priority:'medium', done:false, createdAt:9, tasks:[
+        { id:'tc', title:'Call mom & dad', due:today, done:false },
     ]},
-    { id:'pa', name:'Home',             category:'Personal', priority:'low',    done:false, createdAt:10, tasks:[
-        { id:'td', title:'Clean and organise desk',  due:'',    done:false },
+    { id:'pa', name:'Home', category:'Personal', priority:'low', done:false, createdAt:10, tasks:[
+        { id:'td', title:'Clean and organise desk', due:'', done:false },
     ]},
   ];
 
   let projects = [], activeTab = 'all', editingId = null;
 
-  // Sync status
   const syncEl = document.getElementById('syncStatus');
   function setSyncing() { syncEl.style.background='#fef3c7'; syncEl.style.color='#d97706'; syncEl.textContent='🔄 Syncing…'; }
   function setSynced()  { syncEl.style.background='#dcfce7'; syncEl.style.color='#16a34a'; syncEl.textContent='🟢 Synced'; }
@@ -360,7 +343,6 @@
     setSynced(); render();
   }, () => setOffline());
 
-  // Init
   document.getElementById('headerDate').textContent = new Date().toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
   document.getElementById('newDue').value = today;
   document.querySelectorAll('.tab-btn').forEach(btn => btn.addEventListener('click', () => {
@@ -372,8 +354,6 @@
   document.getElementById('searchInput').addEventListener('input', render);
   document.getElementById('filterCategory').addEventListener('change', render);
   document.getElementById('filterPriority').addEventListener('change', render);
-
-  // Auto-fill category/priority when existing project is picked
   document.getElementById('newProject').addEventListener('input', function() {
     const match = projects.find(p => p.name.toLowerCase() === this.value.toLowerCase());
     if (match) {
@@ -384,31 +364,21 @@
 
   seedIfEmpty();
 
-  // ── Add entry (project + task together) ──────────────────────
   window.addEntry = async function() {
     const projName = document.getElementById('newProject').value.trim();
     const taskTitle = document.getElementById('newTask').value.trim();
     if (!projName) { showToast('⚠️ Please enter a project name'); return; }
-
     setSyncing();
     const existing = projects.find(p => p.name.toLowerCase() === projName.toLowerCase());
-
     if (existing) {
-      // Add task to existing project
       if (!taskTitle) { showToast('⚠️ Please enter a task name'); return; }
       const tasks = [...(existing.tasks||[]), { id: String(Date.now()), title: taskTitle, due: document.getElementById('newDue').value, done: false }];
       await updateDoc(doc(col, existing.id), { tasks });
       showToast('✅ Task added to ' + existing.name);
     } else {
-      // Create new project (with optional first task)
       const id = 'p' + Date.now();
       const firstTasks = taskTitle ? [{ id: 't'+Date.now(), title: taskTitle, due: document.getElementById('newDue').value, done: false }] : [];
-      await setDoc(doc(col, id), {
-        id, name: projName,
-        category: document.getElementById('newCategory').value,
-        priority: document.getElementById('newPriority').value,
-        done: false, createdAt: Date.now(), tasks: firstTasks
-      });
+      await setDoc(doc(col, id), { id, name: projName, category: document.getElementById('newCategory').value, priority: document.getElementById('newPriority').value, done: false, createdAt: Date.now(), tasks: firstTasks });
       showToast('✅ Project "' + projName + '" created!');
     }
     document.getElementById('newProject').value = '';
@@ -416,7 +386,6 @@
     document.getElementById('newDue').value = today;
   };
 
-  // ── Add task inline (from project card) ─────────────────────
   window.addInlineTask = async function(projId) {
     const input = document.getElementById('ti-' + projId);
     const dateInput = document.getElementById('td-' + projId);
@@ -430,14 +399,12 @@
 
   window.inlineKey = function(e, projId) { if(e.key==='Enter') window.addInlineTask(projId); };
 
-  // ── Toggle task done ─────────────────────────────────────────
   window.toggleTask = async function(projId, taskId) {
     const p = projects.find(p => p.id === projId); if (!p) return;
     const tasks = (p.tasks||[]).map(t => t.id===taskId ? {...t, done:!t.done} : t);
     setSyncing(); await updateDoc(doc(col, projId), { tasks });
   };
 
-  // ── Delete task ──────────────────────────────────────────────
   window.deleteTask = async function(projId, taskId) {
     const p = projects.find(p => p.id === projId); if (!p) return;
     const tasks = (p.tasks||[]).filter(t => t.id !== taskId);
@@ -445,20 +412,17 @@
     showToast('🗑 Task deleted');
   };
 
-  // ── Toggle project done ──────────────────────────────────────
   window.toggleProject = async function(id) {
     const p = projects.find(p => p.id === id); if (!p) return;
     setSyncing(); await updateDoc(doc(col, id), { done: !p.done });
     showToast(!p.done ? '🎉 Project done!' : '↩️ Reopened');
   };
 
-  // ── Delete project ───────────────────────────────────────────
   window.deleteProject = async function(id) {
     if (!confirm('Delete this project and all its tasks?')) return;
     setSyncing(); await deleteDoc(doc(col, id)); showToast('🗑 Project deleted');
   };
 
-  // ── Edit project ─────────────────────────────────────────────
   window.openEdit = function(id) {
     const p = projects.find(p => p.id === id); if (!p) return;
     editingId = id;
@@ -476,7 +440,6 @@
     window.closeEdit(); showToast('✏️ Project updated!');
   };
 
-  // ── Clear done / Reset ───────────────────────────────────────
   window.clearDoneProjects = async function() {
     const done = projects.filter(p => p.done || (p.tasks||[]).every(t=>t.done) && p.tasks.length>0);
     if (!done.length) { showToast('No fully-done projects to clear'); return; }
@@ -494,24 +457,21 @@
     await batch.commit(); showToast('↺ Reset to defaults');
   };
 
-  // ── Render ───────────────────────────────────────────────────
   function getDueLabel(due) {
     if (!due) return null;
-    if (due < today)  return { text:'⚠ Overdue',  cls:'overdue' };
-    if (due === today) return { text:'📅 Today',    cls:'today' };
+    if (due < today)  return { text:'⚠ Overdue', cls:'overdue' };
+    if (due === today) return { text:'📅 Today',  cls:'today' };
     return { text:'📅 ' + due, cls:'future' };
   }
 
   function render() {
     const search = document.getElementById('searchInput').value.toLowerCase();
-    const filterCat  = document.getElementById('filterCategory').value;
-    const filterPri  = document.getElementById('filterPriority').value;
+    const filterCat = document.getElementById('filterCategory').value;
+    const filterPri = document.getElementById('filterPriority').value;
 
-    // Update project datalist for autocomplete
     const dl = document.getElementById('projectList');
     dl.innerHTML = projects.map(p => `<option value="${escHtml(p.name)}">`).join('');
 
-    // Stats
     const allTasks = projects.flatMap(p => p.tasks||[]);
     document.getElementById('statProjects').textContent = projects.length;
     document.getElementById('statDone').textContent     = allTasks.filter(t=>t.done).length;
@@ -522,7 +482,6 @@
     document.getElementById('progressFill').style.width = (totalT ? Math.round(doneT/totalT*100):0)+'%';
     document.getElementById('progressCount').textContent = `${doneT} / ${totalT} tasks`;
 
-    // Filter projects
     let visible = projects.filter(p => {
       if (filterCat && p.category !== filterCat) return false;
       if (filterPri && p.priority !== filterPri) return false;
@@ -542,7 +501,6 @@
       return;
     }
 
-    // Group by category
     const grouped = {};
     visible.forEach(p => { (grouped[p.category]=grouped[p.category]||[]).push(p); });
 
@@ -551,13 +509,15 @@
       const section = document.createElement('div');
 
       const catHdr = document.createElement('div'); catHdr.className='cat-header';
-      catHdr.innerHTML=`<span class="cat-dot" style="background:${color}"></span><span class="cat-name">${cat}</span><span class="cat-count">${catProjects.length}</span><span class="cat-toggle">▼</span>`;
-      const catBody = document.createElement('div'); catBody.style.display='';
+      catHdr.innerHTML=`<span class="cat-dot" style="background:${color}"></span><span class="cat-name">${cat}</span><span class="cat-count">${catProjects.length}</span><span class="cat-toggle">▼ Hide</span>`;
+      const catBody = document.createElement('div');
       catBody.style.display='flex'; catBody.style.flexDirection='column'; catBody.style.gap='8px';
       catHdr.addEventListener('click',()=>{
         const c=catBody.style.display==='none';
         catBody.style.display=c?'flex':'none';
-        catHdr.querySelector('.cat-toggle').classList.toggle('collapsed',!c);
+        const tog = catHdr.querySelector('.cat-toggle');
+        tog.classList.toggle('collapsed',!c);
+        tog.textContent = c ? '▼ Hide' : '▶ Show';
       });
 
       catProjects.forEach(p => {
@@ -568,10 +528,13 @@
         const card = document.createElement('div');
         card.className=`project-card priority-${p.priority}${(p.done||allDone)?' all-done':''}`;
 
-        // Task rows
-        const taskRowsHtml = tasks.map(t => {
+        // Sort: pending first, done at the bottom. Hide done in Pending tab.
+        const sortedTasks = [...tasks].sort((a,b) => (a.done===b.done ? 0 : a.done ? 1 : -1));
+        const visibleTasks = activeTab==='pending' ? sortedTasks.filter(t=>!t.done) : sortedTasks;
+
+        const taskRowsHtml = visibleTasks.map(t => {
           const due = getDueLabel(t.due);
-          return `<div class="task-item">
+          return `<div class="task-item${t.done?' task-done-row':''}">
             <div class="task-check ${t.done?'checked':''}" onclick="toggleTask('${p.id}','${t.id}')"></div>
             <div class="task-body">
               <div class="task-title ${t.done?'done':''}">${escHtml(t.title)}</div>
